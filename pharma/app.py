@@ -84,8 +84,7 @@ st.sidebar.info("Clause 6.2: Test speed 10 mm/min, force range 200 N.\nClause 6.
 # HEADER
 # ------------------------------------------------------------------
 st.title("Ampoule Inspection Dashboard")
-st.write(f"**Nominal volume:** {ml} ml  |  **Length l = l1+l2:** {ISO['length'][ml]} mm  |  "
-         f"**Breaking force:** {ISO['Fmin'][ml]}–{ISO['Fmax'][ml]} N")
+st.write(f"**Nominal volume:** {ml} ml")
 
 # ------------------------------------------------------------------
 # PARAMETER TABLE with OK / Defect + measured values
