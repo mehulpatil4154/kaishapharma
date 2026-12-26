@@ -6,7 +6,7 @@ from PIL import Image
 import datetime
 
 st.set_page_config(
-    page_title="ISO 9187-1:2010 | Ampoule Quality Inspection",
+    page_title="ISO 9187-1 | Ampoule Quality Inspection",
     page_icon="🧪",
     layout="wide",
 )
@@ -40,8 +40,8 @@ st.markdown("""
 
 st.markdown("""
 <div class="company-header">
-    <h1>💊 Ampoule Quality Inspection Dashboard</h1>
-    <p>Compliance: ISO 9187-1:2010 (E) — Injection Ampoules | Complete Dimensional & Breaking Force Verification</p>
+    <h1>💊 Ampoule Inspection Dashboard</h1>
+    <p>Compliance: ISO 9187-1 (E) — Injection Ampoules | Complete Dimensional</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -289,7 +289,7 @@ with tabs[2]:
 
     st.markdown("---")
     st.subheader("Clause 6.6 — Test Report Preview")
-    report = f"""ISO 9187-1:2010 (E) — AMPOULE INSPECTION REPORT
+    report = f"""ISO 9187-1 (E) — AMPOULE INSPECTION REPORT
 ------------------------------------------------
 Batch / Lot No.: {batch_no}
 Nominal Volume: {ml} ml
