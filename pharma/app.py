@@ -6,7 +6,7 @@ from PIL import Image
 import datetime
 
 st.set_page_config(
-    page_title="ISO 9187-1 | Ampoule Quality Inspection",
+    page_title="ISO 9187-1 | Ampoule Inspection",
     page_icon="🧪",
     layout="wide",
 )
@@ -40,7 +40,7 @@ st.markdown("""
 
 st.markdown("""
 <div class="company-header">
-    <h1>💊 Ampoule Inspection Dashboard</h1>
+    <h1>💊 Ampoule Dashboard</h1>
     <p>Compliance: ISO 9187-1 (E) — Injection Ampoules | Complete Dimensional</p>
 </div>
 """, unsafe_allow_html=True)
@@ -155,10 +155,9 @@ with st.sidebar:
     st.session_state.ml = ml
     st.markdown("---")
     st.markdown("### 📋 Test Metadata")
-    inspector = st.text_input("Inspector Name", "Quality Engineer")
+    inspector = st.text_input("Inspector Name", "Vision Engineer")
     test_date = st.date_input("Test Date", datetime.date.today())
-    test_place = st.text_input("Place / Lab", "QC Laboratory")
-    batch_no = st.text_input("Batch / Lot No.", "LOT-2026-001")
+    batch_no = st.text_input("Batch No.", "KPA-001")
     st.markdown("---")
     if st.button("🗑️ Reset Current ML Data", use_container_width=True):
         for k in list(st.session_state.records.keys()):
@@ -296,7 +295,6 @@ Nominal Volume: {ml} ml
 Test Length l: {ISO['length'][ml]} mm
 Breaking Force: {ISO['Fmin'][ml]}–{ISO['Fmax'][ml]} N
 Inspector: {inspector}
-Place of Test: {test_place}
 Date: {test_date}
 Total Samples Checked: {total_samples}
 OK (Pass): {total_ok}
